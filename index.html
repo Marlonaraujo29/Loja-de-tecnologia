@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loja online de tecnologia</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">TechPrime Store</div>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Produtos</a></li>
+                <li><a href="#">Contato</a></li>
+            </ul>
+    </header>
+
+    <main class="container">
+        <div class="circulos">
+            <div class="circulo"></div>
+            <div class="circulo"></div>
+            <div class="circulo"></div>
+            <div class="circulo"></div>
+        </div>
+
+        <div class="lista">
+            <div class="item active">
+                <div class="produto-img">
+                    <img src="img/apple-watch.png" alt="apple-watch">
+                </div>
+                <div class="conteudo">
+                    <p class="produto-tag">Novo lançamento</p>
+                    <p class="produto-nome">Apple Watch Series 10</p>
+                    <p class="descricao">O Apple Watch Series 10 é uma opção ideal para quem quer um <br> smartwatch premium,
+                        com design refinado, tela grande e brilhante, <br> carregamento rápido e muitos recursos de saúde</p>
+                    <button class="btn">Saiba mais</button>
+                </div>
+
+            </div>
+            <div class="item">
+                <div class="produto-img">
+                    <img src="img/air-pods.png" alt="air-pods">
+                </div>
+                <div class="conteudo">
+                    <p class="produto-tag">Som premium</p>
+                    <p class="produto-nome">Air Pods</p>
+                    <p class="descricao">Os Air Pods oferecem uma experiência de som premium com cancelamento de ruído
+                        ativo, design confortável e integração perfeita com dispositivos Apple.</p>
+                    <button class="btn">Saiba mais</button>
+                </div>
+            </div>
+            <div class="item">
+                <div class="produto-img">
+                    <img src="img/vision-pro.png" alt="vision-pro">
+                </div>
+                <div class="conteudo">
+                    <p class="produto-tag">Alta performance</p>
+                    <p class="produto-nome">Apple Vision Pro</p>
+                    <p class="descricao">O Apple Vision Pro é um dispositivo revolucionário: um computador espacial que
+                        mistura conteúdo digital com o mundo físico, abrindo um novo tipo de interação.</p>
+                    <button class="btn">Saiba mais</button>
+                </div>
+            </div>
+
+            <div class="setas">
+                <button class="setas-btn" id="antes">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                        class="bi bi-caret-left-square" viewBox="0 0 16 16">
+                        <path
+                            d="M10.205 12.456A.5.5 0 0 0 10.5 12V4a.5.5 0 0 0-.832-.374l-4.5 4a.5.5 0 0 0 0 .748l4.5 4a.5.5 0 0 0 .537.082" /> 
+                    </svg>
+                </button>
+                <button class="setas-btn" id="depois">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                        class="bi bi-caret-right-square" viewBox="0 0 16 16">
+                        <path
+                            d="M5.795 12.456A.5.5 0 0 1 5.5 12V4a.5.5 0 0 1 .832-.374l4.5 4a.5.5 0 0 1 0 .748l-4.5 4a.5.5 0 0 1-.537.082" />
+                    </svg>
+                </button>
+            </div>
+
+            <div class="indicadores">
+                <div class="numeros">01</div>
+                <div class="barras">
+                    <div class="barra active"></div>
+                    <div class="barra"></div>
+                    <div class="barra"></div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+</body>
+
+</html>
